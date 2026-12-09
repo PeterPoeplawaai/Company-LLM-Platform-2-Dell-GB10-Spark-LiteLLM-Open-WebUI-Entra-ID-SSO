@@ -1,0 +1,2 @@
+# Company-LLM-Platform-2-Dell-GB10-Spark-LiteLLM-Open-WebUI-Entra-ID-SSO
+A self-hosted, SSO-protected AI platform for ~700 users.  - **3 open-weight models** on two Dell GB10 Spark nodes (128 GB unified memory each): one for deep thinking, one for coding, one for everyday use. - **Hot-standby failover**: if one Spark dies, the other one already has the missing model(s) loaded and traffic moves within seconds. And more..
